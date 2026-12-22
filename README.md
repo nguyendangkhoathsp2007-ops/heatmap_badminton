@@ -4,8 +4,6 @@
 
 > Hệ thống **không sử dụng** các thư viện ước lượng tư thế dựng sẵn (như MediaPipe, OpenPose). Dữ liệu được nhóm tự trích xuất, gán nhãn và huấn luyện mô hình **YOLOv8** riêng (`weights/best.pt`).
 
----
-
 ## Thành viên nhóm
 
 | STT | Họ và tên |
@@ -16,7 +14,7 @@
 | 4 | Lê Trung Nghĩa |
 | 5 | Hồ Đoàn Nhựt Thắng |
 
----
+
 
 ## Video đầu vào (`input_match.mp4`)
 
@@ -26,7 +24,6 @@ Tải video trận đấu mẫu tại Google Drive và đặt vào thư mục d�
 
 ## Cấu trúc thư mục dự án
 
-```text
 badminton_heatmap/
  run_auto.py              - CHẠY TỰ ĐỘNG 1 LỆNH: đưa video vào -> tự ra demo + heatmap (không cần train lại)
  config.py                - Cấu hình đường dẫn, kích thước nửa sân BWF & biên lọc trọng tài
@@ -46,4 +43,3 @@ badminton_heatmap/
  foot_points.csv          - Tọa độ bàn chân sau khi quy đổi Homography (đơn vị: mét)
  output_heatmap_half.png  - Ảnh heatmap nửa sân đầu ra
  README.md
-```

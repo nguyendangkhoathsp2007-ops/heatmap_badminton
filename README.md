@@ -48,6 +48,7 @@ badminton_heatmap/
  dataset_raw/             - Ảnh thô trích xuất từ video
  
  weights/
+ 
    └── best.pt              - Trọng số mô hình AI đã huấn luyện sẵn
    
  runs/                    - Log và kết quả quá trình huấn luyện

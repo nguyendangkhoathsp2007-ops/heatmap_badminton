@@ -26,20 +26,35 @@ Tải video trận đấu mẫu tại Google Drive và đặt vào thư mục d�
 
 badminton_heatmap/
  run_auto.py              - CHẠY TỰ ĐỘNG 1 LỆNH: đưa video vào -> tự ra demo + heatmap (không cần train lại)
+ 
  config.py                - Cấu hình đường dẫn, kích thước nửa sân BWF & biên lọc trọng tài
+ 
  court_utils.py           - Tự động nhận diện 4 góc sân, Homography, lọc VĐV & vẽ sân 2D
+ 
  1_extract_frames.py      - [Training] Trích xuất khung hình từ video để tạo dataset
+ 
  2_auto_label.py          - [Training] Tự động gán nhãn class 'player' (chỉ trong nửa sân, lọc trọng tài)
+ 
  3_train_yolo.py          - [Training] Huấn luyện & đánh giá mô hình YOLOv8, xuất weights/best.pt
+ 
  4_process_video.py       - Quét video, quy đổi tọa độ bàn chân & lưu foot_points.csv
+ 
  5_plot_heatmap.py        - Tạo ảnh heatmap mượt từ foot_points.csv & in % vùng hoạt động
+ 
  6_make_demo.py           - Tạo riêng video demo (< 2 phút) có live heatmap trực tiếp
+ 
  dataset/                 - Tập dữ liệu train/val và file data.yaml
+ 
  dataset_raw/             - Ảnh thô trích xuất từ video
+ 
  weights/
    └── best.pt              - Trọng số mô hình AI đã huấn luyện sẵn
+   
  runs/                    - Log và kết quả quá trình huấn luyện
+ 
  court_points.json        - Tọa độ 4 góc nửa sân tự động nhận diện được
+ 
  foot_points.csv          - Tọa độ bàn chân sau khi quy đổi Homography (đơn vị: mét)
+ 
  output_heatmap_half.png  - Ảnh heatmap nửa sân đầu ra
- README.md
+ 

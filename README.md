@@ -20,7 +20,7 @@
 
 Tải video trận đấu mẫu tại Google Drive và đặt vào thư mục dự án với tên **`input_match.mp4`**:
 
-- [Tải input_match.mp4 trên Google Drive](https://drive.google.com/file/d/15hz9fopXnDSesXC7Bl0cKgY1_Wnf7jju/view?usp=sharing)
+- [Tải input_match.mp4 trên Google Drive]()
 
 ## Cấu trúc thư mục dự án
 
